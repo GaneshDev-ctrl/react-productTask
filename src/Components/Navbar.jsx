@@ -62,7 +62,7 @@ const Navbar = ({ cartItem, removeItem }) => {
         </div>
       )}
 
-      <div className="bg-sky-200 p-4">
+      <div className="bg-sky-200 p-4 fixed w-full top-0 left-0 z-10">
         <nav className="container mx-auto flex justify-between items-center">
           <h2 className="text-3xl font-bold text-slate-700">Shoppy!</h2>
           <div className="relative cursor-pointer" onClick={openModal}>
